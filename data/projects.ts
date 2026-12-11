@@ -187,11 +187,11 @@ export const projects: Project[] = [
     ],
     stack: ["Next.js 14", "TypeScript", "Tailwind", "Recharts", "OpenAI Assistants API", "Vercel"],
     outcomes: [
-      "Live at heart-eco.vercel.app.",
+      "Live at www.ecoheartai.com.",
       "\"Ask AI\" panel answers grounded strictly in the model's own data, never the open web.",
     ],
     links: [
-      { label: "Live demo", href: "https://heart-eco.vercel.app" },
+      { label: "Live demo", href: "https://www.ecoheartai.com" },
       { label: "GitHub", href: "https://github.com/data-professional-taiyabkhan/HEART-Eco" },
     ],
     highlight: true,

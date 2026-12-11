@@ -65,7 +65,7 @@ export default function ThreeTools() {
           This isn&apos;t a demo bolted onto a portfolio — it&apos;s the same architecture I
           built for{" "}
           <a
-            href="https://heart-eco.vercel.app"
+            href="https://www.ecoheartai.com"
             target="_blank"
             rel="noreferrer"
             className="font-semibold text-ink underline decoration-signal decoration-2 underline-offset-[3px]"

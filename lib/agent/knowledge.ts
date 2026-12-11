@@ -149,9 +149,9 @@ export const PROJECTS = [
       "Forecast horizon: 2026–2030 country projections",
       "Closed knowledge boundary prevents the AI from pulling in outside facts",
       "Supporting model (linear regression averaged with a second model) predicting the HEART score",
-      "Live at heart-eco.vercel.app",
+      "Live at www.ecoheartai.com",
     ],
-    link: "https://heart-eco.vercel.app",
+    link: "https://www.ecoheartai.com",
   },
   {
     name: "Sartorial London",

@@ -135,7 +135,7 @@ export function buildKnowledgeContext(): string {
     out += `- **${e.role}** at ${e.company} (${e.period}, ${e.location}). ${e.summary}\n`;
   });
 
-  out += `\n## Projects\n\nThese notes are Taiyab's own words, so "I" means Taiyab.\n\n`;
+  out += `\n## Projects\n\nThese notes are written in the first person: "I" means Taiyab.\n\n`;
   projects.forEach((p) => {
     out += `### ${p.title} (${p.year})\n`;
     out += `*${p.client} · ${p.role}*\n\n`;

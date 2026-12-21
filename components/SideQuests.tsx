@@ -5,9 +5,8 @@ import { motion } from "framer-motion";
 import { projects } from "@/data/projects";
 import { CaseStudyModal } from "./ProjectCard";
 
-const QUEST_SLUGS = ["nba-shot-analysis", "uk-sponsorship-map", "aapl-risk-analysis", "alzheimers-mri"];
+const QUEST_SLUGS = ["euro-2024-paper", "bluff-simulator", "uk-sponsorship-map", "nba-shot-analysis", "aapl-risk-analysis"];
 const quests = QUEST_SLUGS.map((slug) => projects.find((p) => p.slug === slug)!);
-const euro = projects.find((p) => p.slug === "euro-2024-paper")!;
 
 export default function SideQuests() {
   return (
@@ -33,11 +32,11 @@ export default function SideQuests() {
           transition={{ duration: 0.7 }}
           className="font-display font-semibold text-[clamp(1.05rem,1.9vw,1.4rem)] leading-[1.4] max-w-[760px] text-ink border-l-[3px] border-signal pl-[22px] mb-3.5"
         >
-          &ldquo;{euro.oneLiner} — because 79% of football tweets are actually neutral, and
-          the binary classifier buried the real signal.&rdquo;
+          Two unrelated events on the day of the final made my result. Take those tweets out
+          and there was nothing left to find.
         </motion.blockquote>
         <span className="block font-mono text-[0.64rem] tracking-[0.1em] uppercase text-mute pl-[25px] mb-11">
-          From my MSc dissertation, now a preprint on Zenodo
+          On my Euro 2024 preprint, corrected December 2026
         </span>
 
         <div>

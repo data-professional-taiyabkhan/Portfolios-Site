@@ -6,10 +6,19 @@ import { projects } from "@/data/projects";
 import { CaseStudyModal } from "./ProjectCard";
 import { focusAgentStage } from "@/lib/focus-agent-stage";
 
-// Per the landing-v2 brief: Weft Passport leads ("New · 2026"), then Sartorial London,
-// HEART, Clock-in Pro, MummyHelp, EURO 2024 — an explicit slug order, not just `highlight`.
-const WORK_SLUGS = ["weft-passport", "sartorial-london", "heart-eco", "clock-in-pro", "mummyhelp", "euro-2024-paper"];
-const NEW_SLUGS = new Set(["weft-passport"]);
+// Explicit order, newest work first. Everything not listed here is still known to the agent.
+const WORK_SLUGS = [
+  "pipelineproof",
+  "clock-in-pro",
+  "heart-eco",
+  "clarivance-ai",
+  "weft-passport",
+  "sartorial-london",
+  "godot-bug-finder",
+  "hotel-rate-scraper",
+  "gurucool-recsys",
+];
+const NEW_SLUGS = new Set(["pipelineproof", "hotel-rate-scraper"]);
 
 const workCards = WORK_SLUGS.map((slug) => projects.find((p) => p.slug === slug)!);
 
@@ -26,7 +35,7 @@ export default function Work() {
         >
           <span className="eyebrow block mb-2.5 !text-[#8B93A1]">02 — Selected work</span>
           <h2 className="font-display font-extrabold text-display-lg text-[#F3EFE6]">
-            Shipped, deployed, measured.
+            Shipped, deployed, checked.
           </h2>
         </motion.div>
 
@@ -42,7 +51,7 @@ export default function Work() {
             onClick={focusAgentStage}
             className="font-mono text-[0.74rem] tracking-[0.12em] uppercase text-signal border-b border-signal pb-[3px]"
           >
-            All eleven projects — or just ask the agent ↑
+            There&apos;s more. Ask the agent ↑
           </button>
         </div>
       </div>
@@ -72,7 +81,6 @@ function WorkCard({
       >
         <span className="font-mono text-[0.62rem] tracking-[0.14em] uppercase text-[#8B93A1]">
           {isNew ? <b className="text-signal font-medium">New · 2026</b> : project.year}
-          {isNew && " · Paid engagement"}
         </span>
         <h3 className="font-display font-semibold text-xl text-[#F3EFE6]">{project.title}</h3>
         <p className="text-[0.88rem] text-[#B9BFC9] flex-1">{project.oneLiner}</p>

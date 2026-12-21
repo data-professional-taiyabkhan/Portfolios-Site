@@ -15,7 +15,7 @@ const TOOLS = [
   },
   {
     fn: "knowledge_base",
-    body: "Grounded on my actual projects, metrics, and CV — with 9 refusal rules so it doesn't invent achievements I never had.",
+    body: "Answers only from what I've written about my projects, with hard refusal rules so it doesn't invent achievements I never had.",
     via: "Curated corpus · guardrails",
   },
 ];
@@ -62,7 +62,7 @@ export default function ThreeTools() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="mt-[26px] text-[0.95rem] text-ink-soft max-w-[640px]"
         >
-          This isn&apos;t a demo bolted onto a portfolio — it&apos;s the same architecture I
+          This isn&apos;t a demo bolted onto a portfolio. It follows the same idea as the assistant I
           built for{" "}
           <a
             href="https://www.ecoheartai.com"
@@ -70,10 +70,9 @@ export default function ThreeTools() {
             rel="noreferrer"
             className="font-semibold text-ink underline decoration-signal decoration-2 underline-offset-[3px]"
           >
-            HEART AI
+            HEART-Eco
           </a>
-          , a paid engagement&apos;s agentic analyst. Want one for your product? That&apos;s a
-          very good reason to press &ldquo;Book a call&rdquo;.
+          : closed knowledge, strict routing between tools, and no guessing.
         </motion.p>
       </div>
     </section>

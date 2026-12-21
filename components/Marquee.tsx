@@ -3,10 +3,10 @@
 const items = [
   "I build AI products that move from idea → demo → deployed",
   "Royal Holloway MSc · Merit",
-  "Founding AI Engineer · Autostrata",
+  "Founder & Engineer · Autostrata",
   "Currently building in the UK",
-  "Preprint on Zenodo",
-  "7 paid builds delivered",
+  "Next: MSc Cyber Security, February 2027",
+  "9 paid builds delivered",
 ];
 
 export default function Marquee() {

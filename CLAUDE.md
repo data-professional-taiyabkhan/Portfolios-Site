@@ -30,7 +30,7 @@ The agent backend needs env vars to function locally (see `.env.example` for the
 2. **Embedded AI agent** — the agent's chat console (`AgentStage.tsx`) is mounted inside `Hero.tsx`, embedded inline in the page (not a slide-out drawer). `AgentLauncher.tsx` is just a floating "Ask my AI" pill that appears after scrolling past the hero and, on click, dispatches an `open-agent-drawer` `CustomEvent` (via `lib/focus-agent-stage.ts`) that `AgentStage` listens for to scroll itself into view and focus its input — there is no separate drawer/panel state anymore. `AgentChat.tsx` is the old slide-out-drawer implementation and is **dead code, unused, kept pending removal** — don't extend it, and don't be misled by it still being present. Both `AgentStage.tsx` and (the now-dead) `AgentChat.tsx` talk to `app/api/agent/route.ts`, a real tool-calling agent, not a scripted demo:
    - `app/api/agent/route.ts` — streaming endpoint using Vercel AI SDK (`streamText`) with Claude Haiku 4.5 via OpenRouter, `stepCountIs(6)` for multi-step tool loops, and per-IP rate limiting (50/day, 20/10min) before touching the model.
    - `lib/agent/system-prompt.ts` — persona, voice, and hard refusal rules (never invents facts, never negotiates on Taiyab's behalf, never claims to be Taiyab, rejects jailbreak attempts).
-   - `lib/agent/knowledge.ts` — the agent's *only* source of truth about Taiyab (closed knowledge boundary — no web search, no general knowledge).
+   - `lib/agent/knowledge.ts` — the agent's *only* source of truth about Taiyab (closed knowledge boundary — no web search, no general knowledge). Its project section is built from `data/projects.ts`, so the page and the agent always say the same thing; profile, education, experience and the `PROJECT_NOTES` cautions are written in this file.
    - `lib/agent/tools.ts` — three tools: `check_availability` + `book_meeting` (real Cal.com API v2 bookings via `lib/agent/cal.ts`), and `leave_message` (real email via Resend, `lib/agent/resend.ts`).
    - `lib/rate-limit.ts` — in-memory per-IP limiter (not cross-instance; swap to Upstash Redis if traffic grows).
 
@@ -38,7 +38,7 @@ The agent backend needs env vars to function locally (see `.env.example` for the
 
 ### Content model
 
-All project/case-study content lives in one typed array: `data/projects.ts` (`Project` type + `projects: Project[]`). To add or edit a project, edit only this file — titles, metrics, problem/approach/outcomes, tags, stack. `category` is one of `"client" | "research" | "analysis" | "tool"`; `highlight: true` surfaces a project in "Selected work" instead of "Research & analysis". Components never hardcode project copy — they map over this array.
+All project/case-study content lives in one typed array: `data/projects.ts` (`Project` type + `projects: Project[]`). To add or edit a project, edit only this file — titles, metrics, problem/approach/outcomes, tags, stack. `category` is one of `"client" | "research" | "analysis" | "tool"`; `highlight: true` surfaces a project in "Selected work" instead of "Research & analysis". Components never hardcode project copy — they map over this array. `Work.tsx` and `SideQuests.tsx` pick which slugs appear and in what order. Facts come from Taiyab's Source of Truth document (v5.8, 21 Dec 2026): don't add a claim that isn't in it, and never bring back the Euro 2024 "p = 0.012" finding, which was withdrawn.
 
 ### Design tokens
 

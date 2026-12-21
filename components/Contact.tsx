@@ -29,10 +29,10 @@ export default function Contact() {
           <span className="text-signal-soft">The agent books straight into my calendar.</span>
         </motion.h2>
 
-        <div className="grid md:grid-cols-12 gap-12 mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
           <div className="md:col-span-6">
             <p className="text-xl md:text-2xl leading-relaxed text-paper/85 max-w-2xl">
-              I&apos;m available for full-time data, ML, and AI engineering roles, and for project work through Autostrata. Always happy to hear about research opportunities too.
+              I start an MSc in Cyber Security in February 2027, and I&apos;m looking for data, ML and AI work alongside it. Always happy to hear about research too.
             </p>
             <button
               type="button"
@@ -115,16 +115,16 @@ function ContactRow({
       target={href.startsWith("http") ? "_blank" : undefined}
       rel="noreferrer"
       download={download}
-      className="group flex items-center justify-between gap-4 py-4 px-5 border border-paper/20 hover:border-accent-soft rounded-2xl transition-colors"
+      className="group flex items-center justify-between gap-3 sm:gap-4 py-4 px-4 sm:px-5 border border-paper/20 hover:border-accent-soft rounded-2xl transition-colors"
     >
-      <div className="flex items-center gap-4">
-        <Icon className="w-5 h-5 text-accent-soft" />
-        <div>
+      <div className="flex items-center gap-3 sm:gap-4 min-w-0">
+        <Icon className="w-5 h-5 shrink-0 text-accent-soft" />
+        <div className="min-w-0">
           <div className="eyebrow !text-paper/50">{label}</div>
-          <div className="text-base mt-0.5">{value}</div>
+          <div className="text-sm sm:text-base mt-0.5 break-words">{value}</div>
         </div>
       </div>
-      <ArrowUpRight className="w-5 h-5 text-paper/40 group-hover:text-accent-soft group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all" />
+      <ArrowUpRight className="w-5 h-5 shrink-0 text-paper/40 group-hover:text-accent-soft group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all" />
     </a>
   );
 }

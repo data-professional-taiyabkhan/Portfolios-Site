@@ -4,8 +4,9 @@ import { motion } from "framer-motion";
 
 const facts = [
   { label: "Education", value: "MSc Data Science & Analytics, Merit — Royal Holloway" },
-  { label: "Research", value: "Preprint · Zenodo" },
-  { label: "Paid builds", value: "7 paid builds delivered via Autostrata" },
+  { label: "Next", value: "MSc Cyber Security, University of West London, from February 2027" },
+  { label: "Paid builds", value: "9 delivered for 7 businesses, via Autostrata" },
+  { label: "Research", value: "Euro 2024 sentiment preprint, corrected December 2026" },
   { label: "Visa", value: "Right to work in the UK (Graduate Visa to Jan 2027)" },
   { label: "Base", value: "Egham, Surrey, UK" },
 ];
@@ -39,9 +40,9 @@ export default function About() {
               build.
             </p>
             <p className="mt-4 text-[1.02rem] text-ink-soft max-w-[560px]">
-              Today I split my time between delivery work through Autostrata, original
-              research, and data stories nobody asked for but I couldn&apos;t stop thinking
-              about. Everything on this site is a live deployment, not a mockup.
+              Today I split my time between client work through Autostrata, research, and data
+              stories nobody asked for but I couldn&apos;t stop thinking about. In February 2027
+              I start a second MSc, in Cyber Security, at the University of West London.
             </p>
           </div>
 

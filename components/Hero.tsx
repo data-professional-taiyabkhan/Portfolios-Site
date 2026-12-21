@@ -98,7 +98,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.5 }}
               className="mt-[18px] text-base text-ink-soft max-w-[480px]"
             >
-              Data &amp; AI Engineer, Founding AI Engineer at Autostrata — and this portfolio runs
+              Data &amp; AI Engineer and founder of Autostrata, and this portfolio runs
               on my own work. Don&apos;t just read about it,{" "}
               <span className="relative whitespace-nowrap font-semibold text-ink">
                 interview it
@@ -111,7 +111,7 @@ export default function Hero() {
                   <path d="M4,14 C 70,6 190,4 296,11" fill="none" stroke="currentColor" className="text-signal" strokeWidth={3.4} strokeLinecap="round" />
                 </svg>
               </span>
-              . The console is live: it knows everything I&apos;ve shipped, books straight
+              . The console is live: it knows my projects, books straight
               into my real calendar, and takes messages that reach my inbox.
             </motion.p>
 
@@ -146,10 +146,10 @@ export default function Hero() {
                 MSc Data Science · <b className="text-ink font-medium">Royal Holloway, Merit</b>
               </span>
               <span>
-                Preprint · <b className="text-ink font-medium">Zenodo</b>
+                Next · <b className="text-ink font-medium">MSc Cyber Security, UWL, Feb 2027</b>
               </span>
               <span>
-                <b className="text-ink font-medium">7</b> paid builds delivered
+                <b className="text-ink font-medium">9</b> paid builds delivered
               </span>
             </motion.div>
           </div>

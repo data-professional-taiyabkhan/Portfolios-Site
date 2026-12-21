@@ -90,6 +90,12 @@ export function ProjectCard({ project }: { project: Project }) {
   );
 }
 
+// One column per metric, so a case study with two or three has no empty cell.
+const METRIC_COLS: Record<number, string> = {
+  3: "grid-cols-1 sm:grid-cols-3",
+  4: "grid-cols-2 md:grid-cols-4",
+};
+
 export function CaseStudyModal({
   project,
   open,
@@ -142,7 +148,9 @@ export function CaseStudyModal({
                 </p>
 
                 {project.metrics && (
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-line border border-line rounded-2xl overflow-hidden mb-14">
+                  <div
+                    className={`grid gap-px bg-line border border-line rounded-2xl overflow-hidden mb-14 ${METRIC_COLS[project.metrics.length] ?? "grid-cols-2"}`}
+                  >
                     {project.metrics.map((m, i) => (
                       <div key={i} className="bg-paper p-5">
                         <div className="font-display text-3xl text-ink leading-tight">{m.value}</div>

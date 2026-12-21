@@ -18,7 +18,7 @@ export const PROFILE = {
   company: "AutoStrata Ltd (autostrata.ai), a UK-registered product studio he founded in 2025. He does the engineering and the delivery.",
   oneLiner: "I build AI products that move from idea → demo → deployed.",
   availability:
-    "Starting an MSc in Cyber Security at the University of West London in February 2027, and interested in data, ML, AI and research work alongside it. Hours, dates and terms are for Taiyab to discuss directly.",
+    "Starting an MSc in Cyber Security at the University of West London in February 2027, and interested in data, ML, AI and research work alongside it.",
   responseTime: "Usually replies within 24 hours.",
 };
 

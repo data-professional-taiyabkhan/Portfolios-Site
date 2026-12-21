@@ -23,7 +23,10 @@ function extractParts(message: any) {
   const text = parts
     .filter((p: any) => p.type === "text")
     .map((p: any) => p.text)
-    .join("");
+    .join("")
+    // The window shows plain text, so drop any markdown marks the model still writes.
+    .replace(/\*\*|`/g, "")
+    .replace(/^#{1,6} +/gm, "");
   const toolParts = parts.filter(
     (p: any) => p.type?.startsWith("tool-") || p.type === "tool-call" || p.type === "tool-result"
   );

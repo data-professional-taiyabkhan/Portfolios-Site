@@ -67,7 +67,7 @@ export async function POST(req: Request) {
     tools: agentTools,
     // Allow up to 6 tool-calling steps in one turn (e.g. check_availability -> book_meeting)
     stopWhen: stepCountIs(6),
-    temperature: 0.4,
+    temperature: 0.2,
   });
 
   return result.toUIMessageStreamResponse();

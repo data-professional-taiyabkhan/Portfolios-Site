@@ -18,7 +18,7 @@ export const PROFILE = {
   company: "AutoStrata Ltd (autostrata.ai), a UK-registered product studio he founded in 2025. He does the engineering and the delivery.",
   oneLiner: "I build AI products that move from idea → demo → deployed.",
   availability:
-    "Yes, he is looking for work now: data, ML, AI and research roles. In February 2027 he starts an MSc in Cyber Security at the University of West London and wants a role alongside it. If someone is hiring, offer to book a call or pass the details on to him.",
+    "Yes, he is looking for work now: data, ML, AI and research roles. If someone is hiring, offer to book a call or pass the details on to him.",
   responseTime: "Usually replies within 24 hours.",
 };
 

@@ -61,7 +61,7 @@ export const EXPERIENCE = [
     period: "June 2025 – Present",
     location: "Egham, UK",
     summary:
-      "A UK-registered product studio. He has delivered 8 paid builds for 6 paying businesses, and three of them came back for more work. Work includes HEART-Eco, Weft Passport, Sartorial London and Clarivance AI, plus the studio's own product, Clock-in Pro.",
+      "A UK-registered product studio. He has delivered 8 paid builds for 6 paying businesses, and three of them came back for more work. The paid work includes HEART-Eco, Weft Passport, Sartorial London and Clarivance AI. Clock-in Pro is the studio's own product, so it isn't one of the 8 paid builds.",
   },
   {
     role: "AI Content Analyst (Contract)",

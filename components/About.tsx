@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 const facts = [
   { label: "Education", value: "MSc Data Science & Analytics, Merit — Royal Holloway" },
   { label: "Next", value: "MSc Cyber Security, University of West London, from February 2027" },
-  { label: "Paid builds", value: "9 delivered for 7 businesses, via Autostrata" },
+  { label: "Paid builds", value: "8 delivered for 6 businesses, via Autostrata" },
   { label: "Research", value: "Euro 2024 sentiment preprint, corrected December 2026" },
   { label: "Visa", value: "Right to work in the UK (Graduate Visa to Jan 2027)" },
   { label: "Base", value: "Egham, Surrey, UK" },

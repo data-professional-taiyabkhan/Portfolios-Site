@@ -6,7 +6,7 @@ const items = [
   "Founder & Engineer · Autostrata",
   "Currently building in the UK",
   "Next: MSc Cyber Security, February 2027",
-  "9 paid builds delivered",
+  "8 paid builds delivered",
 ];
 
 export default function Marquee() {

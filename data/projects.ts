@@ -58,7 +58,7 @@ export const projects: Project[] = [
     slug: "pipelineproof",
     number: "01",
     title: "PipelineProof",
-    client: "Commissioned build · via Autostrata",
+    client: "Built for a friend's product idea",
     year: "2026",
     role: "Engineer",
     category: "client",

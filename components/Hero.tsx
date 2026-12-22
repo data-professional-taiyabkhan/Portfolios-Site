@@ -149,7 +149,7 @@ export default function Hero() {
                 Next · <b className="text-ink font-medium">MSc Cyber Security, UWL, Feb 2027</b>
               </span>
               <span>
-                <b className="text-ink font-medium">9</b> paid builds delivered
+                <b className="text-ink font-medium">8</b> paid builds delivered
               </span>
             </motion.div>
           </div>

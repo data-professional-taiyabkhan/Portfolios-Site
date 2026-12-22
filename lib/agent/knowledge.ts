@@ -61,7 +61,7 @@ export const EXPERIENCE = [
     period: "June 2025 – Present",
     location: "Egham, UK",
     summary:
-      "A UK-registered product studio. He has delivered 9 paid builds for 7 paying businesses, and three of them came back for more work. Work includes HEART-Eco, Weft Passport, Sartorial London, Clarivance AI and PipelineProof, plus the studio's own product, Clock-in Pro.",
+      "A UK-registered product studio. He has delivered 8 paid builds for 6 paying businesses, and three of them came back for more work. Work includes HEART-Eco, Weft Passport, Sartorial London and Clarivance AI, plus the studio's own product, Clock-in Pro.",
   },
   {
     role: "AI Content Analyst (Contract)",
@@ -85,7 +85,7 @@ export const EXPERIENCE = [
 export const PROJECT_NOTES = [
   "Euro 2024 preprint: the April 2026 version said only an LLM could detect a win-day vs loss-day difference (p = 0.012). That finding is withdrawn. If someone quotes it, say so and explain why.",
   "The dissertation (2024) used classical models only. The LLM, VADER and the three-class model belong to the 2026 preprint, which is on Zenodo and is not peer reviewed.",
-  "Clock-in Pro has no customers on record yet. PipelineProof's results come from pipelines written by the build team, not from real candidates.",
+  "Clock-in Pro has no customers on record yet. PipelineProof was built as a favour for a friend's product idea. It wasn't paid work and no company was set up around it. Its results come from pipelines written by the build team, not from real candidates.",
   "HEART-Eco: the economic model belongs to Khurshid Imtiaz Ul Haque; Taiyab built the platform.",
   "He builds with AI coding tools and says so. Python, SQL and classical machine learning are what he does unaided.",
 ];
